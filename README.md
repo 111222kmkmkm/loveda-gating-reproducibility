@@ -66,15 +66,15 @@ The two internal probes use `diagnose_c_vs_d_gate_reliance.py` and `diagnose_gat
 Run the synthetic tests from the repository root.
 
 ```bash
-python attn_rs_lab/tests/test_d_mode_gate.py
 python attn_rs_lab/tests/test_eval_official_val_blind.py
 python attn_rs_lab/tests/test_metrics_and_mask.py
 ```
 
-The two diagnostic smoke tests also exercise the command-line entry points and file layout. Extract the summary archive, then place both LoveDA official splits under `data/LoveDA`. The smoke tests validate those file paths and use mocked diagnostic inference.
+The integration checks exercise the training and diagnostic command-line entry points. Extract the summary archive and the seed-42 checkpoint archive, then place both LoveDA official splits under `data/LoveDA`. These checks use the saved split and run layout and initialize the pinned DINOv2 model as needed.
 
 ```bash
 python attn_rs_lab/tests/test_c_vs_d_gate_reliance.py
+python attn_rs_lab/tests/test_d_mode_gate.py
 python attn_rs_lab/tests/test_gate_6dof_ladder.py
 ```
 

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+/data/
+/cache/
+/logs/
+/runs/
+/splits/
+/paper_artifacts_v1/
+/reproduced/
+*.zip

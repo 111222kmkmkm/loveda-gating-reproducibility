@@ -1,0 +1,10 @@
+# Tested environment (Python 3.11 / 3.12, CUDA 12.8 on RTX 4070 Laptop 8 GB)
+torch>=2.5.0
+transformers>=4.46.0
+numpy>=1.26.0
+scipy>=1.13.0
+scikit-image>=0.24.0
+opencv-python>=4.10.0
+Pillow>=10.0.0
+matplotlib>=3.9.0
+tqdm>=4.66.0
